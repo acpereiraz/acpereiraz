@@ -1,6 +1,6 @@
 ### Hi, im Antonio.👋
 
-Im an React Front-end Developer.
+Im an Node & React Fullstack Developer.
 - 📖 Currently working on projects to facilitate my needs and people needs
 
 ###### What i work with:
